@@ -10,3 +10,4 @@
 - former **lead infrastructure engineer** @ gridlock by couriway
 - projects i work on have raised over **$120,000** for charity.
 - former team captain @ ftc 23396
+- most of my projects are confidential and as such the activity on this profile may not represent what i'm actually up to :)
