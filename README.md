@@ -1,5 +1,5 @@
 <h3 align="center">
-  accessible frontend interfaces, real-time, and scalable infrastructure
+  accessible frontend interfaces, real-time and scalable infrastructure
 </h3>
 
 <p align="center"> 
